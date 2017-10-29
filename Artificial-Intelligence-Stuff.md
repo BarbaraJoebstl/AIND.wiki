@@ -1,1 +1,0 @@
-All my sketchnotes about Artifical Intelligence stuff can be found here.
