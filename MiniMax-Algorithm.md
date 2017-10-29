@@ -1,0 +1,1 @@
+![minimax_sketchnotes](https://user-images.githubusercontent.com/6280553/32146067-68c1ce7a-bcd2-11e7-860e-df9170082c57.jpg)
